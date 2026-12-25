@@ -1,0 +1,15 @@
+{
+  "data_name": "stock-universe",
+  "encryption": {
+    "encoding": "base64",
+    "iterations": 200000,
+    "kdf": "PBKDF2-HMAC-SHA256",
+    "method": "PBKDF2-HMAC-SHA256 + HMAC-SHA256 stream XOR",
+    "nonce": "jfA+owj+NZXC75l1jrkv+g==",
+    "plaintext": "UTF-8 JSON, sort_keys=True, separators=(',', ':')",
+    "salt": "Ct+rhZqrmGix16djgtihFw==",
+    "tag": "FfzGodRNb1Fc8sa+GjC5XUb2YoeAEHBCZ97j72S9+Hk="
+  },
+  "file": "stock-universe.json",
+  "updated_at": "2026-12-25T06:35:07.518272+00:00"
+}
